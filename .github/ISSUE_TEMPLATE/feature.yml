@@ -1,0 +1,16 @@
+name: Feature request
+description: An instruction, an API or a capability OMIL should support
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: The program behavior you want to work, and why
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Where it shows up
+      description: The missing instruction or API as `omil coverage` or the trace reports it
